@@ -1,0 +1,285 @@
+time,label,system,prompt,temperature,output
+09:40:41,Mission 1,,Explain 'average length of stay (ALOS)' to a new front-office executive at an Indian hospital in under 100 words.,0.3,"Welcome to the team! **Average Length of Stay (ALOS)** is the average number of days a patient spends in our hospital. 
+
+**Formula:**  
+*Total Inpatient Days ÷ Total Discharges* (over a specific period)
+
+**Why it matters to you:**
+* **Bed Turnover:** A lower, optimal ALOS means beds free up faster, helping you admit waiting patients quickly.
+* **Smooth Operations:** It shows how efficiently medical, billing, and front-desk teams coordinate discharges.
+* **Patient Satisfaction:** Patients get quality care and return home without unnecessary delays.
+
+Tracking ALOS helps you manage bed allocation efficiently every day!"
+09:45:41,Explain: WEAK prompt,,Explain ALOS.,0.3,"The acronym **ALOS** primarily refers to two very different things depending on the context: **Healthcare Management** or **Space Technology/Remote Sensing**. 
+
+Here is a clear explanation of both.
+
+---
+
+### 1. ALOS in Healthcare: **Average Length of Stay**
+In healthcare administration, **ALOS** stands for **Average Length of Stay**. It is a crucial metric used to measure the efficiency and financial performance of hospitals and care facilities.
+
+* **What it measures:** The average number of days a patient stays in a hospital from admission to discharge.
+* **How it’s calculated:**
+  $$\text{ALOS} = \frac{\text{Total Number of Patient Days spent in a given period}}{\text{Total Number of Discharges/Admissions in that period}}$$
+
+#### Why ALOS Matters:
+* **Hospital Efficiency:** A shorter ALOS generally indicates that a hospital is treating patients efficiently, managing beds well, and avoiding bottlenecks in care delivery.
+* **Cost of Care:** Hospital stays are expensive. Reducing ALOS safely lowers the overall cost of care for both patients and healthcare providers.
+* **Quality Indicator:** 
+  * *Too long:* Might indicate hospital-acquired infections, slow lab results, or inefficient discharge planning.
+  * *Too short:* Might indicate patients are being rushed out before they are stable, which can lead to high **readmission rates**.
+* **Global Benchmark:** The OECD tracks national ALOS metrics to compare global healthcare systems. For example, the average hospital stay across OECD countries is around 7 to 8 days, but it varies widely by country and medical condition.
+
+---
+
+### 2. ALOS in Space & Earth Observation: **Advanced Land Observing Satellite**
+In satellite technology and remote sensing, **ALOS** refers to a series of Earth-observation satellites developed by **JAXA** (the Japan Aerospace Exploration Agency). The Japanese name for this program is **Daichi**.
+
+The primary purpose of the ALOS program is to map land features, monitor natural disasters, and track environmental changes globally.
+
+#### Major Satellites in the ALOS Program:
+1. **ALOS (Daichi 1):** Launched in 2006 (operated until 2011). It carried optical sensors and Synthetic Aperture Radar (SAR) to create high-resolution 3D maps of Earth's land surface.
+2. **ALOS-2 (Daichi-2):** Launched in 2014. It uses L-band Synthetic Aperture Radar (PALSAR-2), which can penetrate clouds, smoke, and vegetation to see the ground day or night.
+3. **ALOS-4 (Daichi-4):** Successfully launched in July 2024, continuing the radar-based observation mission with a significantly wider field of view.
+
+#### Key Applications:
+* **Disaster Response:** Assessing damage after earthquakes, tsunamis, volcanic eruptions, and floods.
+* **Environmental Tracking:** Monitoring deforestation in the Amazon, tracking sea ice movements, and measuring land subsidence (ground sinking).
+* **Cartography:** Updating topographical maps and urban planning data.
+
+---
+
+### Summary Checklist: Which ALOS do you mean?
+
+| Context | Meaning | Key Focus |
+| :--- | :--- | :--- |
+| **Healthcare / Medicine** | **Average Length of Stay** | Patient days, bed management, operational efficiency |
+| **Space / Geology / GIS** | **Advanced Land Observing Satellite** | Radar, high-res Earth mapping, disaster monitoring |"
+09:46:18,Explain: STRONG prompt,,"You are a training lead at a NABH-accredited hospital. Explain average length of stay (ALOS) to a new front-office executive. Use under 80 words, one formula and one example with numbers.",0.3,"Welcome to the team! **Average Length of Stay (ALOS)** measures the average number of days a patient occupies a hospital bed. Optimizing ALOS ensures operational efficiency and quality care under our NABH standards.
+
+**Formula:**
+$$\text{ALOS} = \frac{\text{Total Inpatient Days}}{\text{Total Discharges}}$$
+
+**Example:** 
+If 10 discharged patients stayed a combined total of 40 days this week:
+$$\text{ALOS} = \frac{40 \text{ days}}{10 \text{ patients}} = 4 \text{ days}$$
+
+This helps you manage bed allocation smoothly!"
+09:46:36,Summarise: WEAK prompt,,"Summarise: I came for my mother's cardiology follow-up at 10 am. We were told to wait, then sent to billing twice because the TPA approval was not updated. Nobody explained anything. We finally saw the doctor at 1:15 pm and she was kind, but my mother is diabetic and missed her lunch. Very poor coordination.",0.3,"**Summary:** 
+
+Due to poor administrative coordination and uncommunicated TPA billing issues, a diabetic patient faced a three-hour delay (10:00 AM to 1:15 PM) for a cardiology follow-up and missed her lunch. While the doctor was kind, the overall process was poorly managed."
+09:46:47,Summarise: STRONG prompt,,"You are a patient-relations executive. Summarise the complaint below in exactly 3 bullet points, then give 1 root cause and 1 action. Do not add facts that are not in the text.
+
+Complaint: I came for my mother's cardiology follow-up at 10 am. We were told to wait, then sent to billing twice because the TPA approval was not updated. Nobody explained anything. We finally saw the doctor at 1:15 pm and she was kind, but my mother is diabetic and missed her lunch. Very poor coordination.",0.3,"**Complaint Summary:**
+* The patient and her mother arrived at 10:00 am for a cardiology follow-up but experienced a long delay, finally seeing the doctor at 1:15 pm.
+* They were sent to billing twice without any explanation because the TPA approval was not updated.
+* The delay and poor coordination caused the patient's diabetic mother to miss her lunch.
+
+**Root Cause:**
+Lack of coordination and failure to update the TPA approval status, combined with staff failing to communicate the situation to the patient.
+
+**Action:**
+Improve coordination between front-desk and billing teams to ensure TPA approvals are updated promptly and staff clearly explain any delays to waiting patients."
+09:47:28,Classify: WEAK prompt,,"Classify this complaint: I came for my mother's cardiology follow-up at 10 am. We were told to wait, then sent to billing twice because the TPA approval was not updated. Nobody explained anything. We finally saw the doctor at 1:15 pm and she was kind, but my mother is diabetic and missed her lunch. Very poor coordination.",0.3,"Here is the multi-category classification for this complaint:
+
+### **Primary Classification**
+* **Main Category:** Operational & Administrative Inefficiency
+* **Secondary Category:** Excessive Wait Time / Delay in Care
+* **Tertiary Category:** Patient Experience & Communication Deficit
+
+---
+
+### **Detailed Classification Breakdown**
+
+| Attribute | Classification |
+| :--- | :--- |
+| **Primary Category** | Administrative / Operations |
+| **Sub-Categories** | • TPA / Insurance Desk Inefficiency<br>• Long Wait Times (>3 hours)<br>• Lack of Communication / Staff Courtesy<br>• Risk to Vulnerable Patient (Diabetic delay) |
+| **Clinical Care Rating** | **Positive** (Doctor was described as kind and competent) |
+| **Non-Clinical Care Rating** | **Highly Dissatisfied** |
+| **Severity Level** | **Medium to High** *(Elevated to High due to potential clinical risk: a diabetic patient missing a timely meal)* |
+| **Department(s) Responsible**| 1. TPA / Insurance Desk<br>2. OPD Billing / Reception Desk<br>3. Patient Experience / Guest Relations |
+
+---
+
+### **Key Issue Tagging (for CRM / Escalation Systems)**
+`#TPA_Delay` `#Long_Wait_Time` `#Billing_Issue` `#Poor_Communication` `#Patient_Safety_Risk` `#Diabetic_Care_Delay` `#OPD_Operations`
+
+---
+
+### **Suggested Action / Escalation Path**
+1. **Immediate Action:** Patient Experience team should reach out to the family to apologize for the delay and offer a formal resolution regarding the TPA desk bottleneck.
+2. **Process Review:** Audit the TPA approval desk and OPD billing handoff process to prevent repeat back-and-forth loops for pre-approved/insurance patients.
+3. **Staff Guidance:** Remind front-desk staff to prioritize/flag patients with medical conditions (like diabetes) who are experiencing severe delays so they can be provided assistance or clear timelines."
+09:47:49,Classify: STRONG prompt,,"Classify the complaint below into one or more of: Billing, Waiting time, Staff behaviour, Clinical care, Facilities. Return a table with Category | Evidence (quote) | Confidence (High/Medium/Low).
+
+I came for my mother's cardiology follow-up at 10 am. We were told to wait, then sent to billing twice because the TPA approval was not updated. Nobody explained anything. We finally saw the doctor at 1:15 pm and she was kind, but my mother is diabetic and missed her lunch. Very poor coordination.",0.3,"Here is the classification of the complaint based on the provided text:
+
+| Category | Evidence (quote) | Confidence (High/Medium/Low) |
+| :--- | :--- | :--- |
+| **Billing** | ""...sent to billing twice because the TPA approval was not updated."" | High |
+| **Waiting time** | ""I came for my mother's cardiology follow-up at 10 am... We finally saw the doctor at 1:15 pm..."" | High |
+| **Staff behaviour** | ""Nobody explained anything."" | High |
+
+*(Note: **Clinical care** and **Facilities** were not included as there are no direct complaints regarding the doctor's medical treatment—the doctor was noted as ""kind""—or the physical infrastructure.)*"
+09:51:39,Translate: WEAK prompt,,Translate to Hindi: Do not eat or drink after 10 pm before surgery.,0.3,"Here are a few ways to translate this to Hindi, depending on the level of formality:
+
+**Standard/Common Translation (Recommended):**
+> ""सर्जरी से पहले रात 10 बजे के बाद कुछ भी न खाएं या पीएं।""
+> *(Surgery se pehle raat 10 baje ke baad kuchh bhi na khaayein ya peeyein.)*
+
+**Slightly more formal/Polite:**
+> ""कृपया सर्जरी से पहले रात 10 बजे के बाद कुछ भी खाना या पीना बंद कर दें।""
+> *(Kripya surgery se pehle raat 10 baje ke baad kuchh bhi khaana ya peena band kar dein.)*
+
+*Note: You can use **""ऑपरेशन"" (Operation)** instead of **""सर्जरी"" (Surgery)**, as both words are widely understood in Hindi.*"
+09:52:03,Translate: STRONG prompt,,"Translate this pre-surgery instruction into simple Hindi a Class 6 student can read, then back-translate it into English so a nurse can check the meaning: 'Do not eat or drink anything after 10 pm the night before your surgery. You may take your morning BP tablet with a sip of water.'",0.3,"Here is the translation in simple Hindi, followed by the back-translation into English.
+
+---
+
+### 1. Simple Hindi Translation (for a Class 6 student)
+
+> **""आपके ऑपरेशन से पहली रात, रात 10 बजे के बाद कुछ भी मत खाइए और न ही पीजिए। सुबह बीपी (BP) की दवाई लेने के लिए आप सिर्फ एक घूँट पानी पी सकते हैं।""**
+
+---
+
+### 2. English Back-Translation (for the nurse to check)
+
+> *""On the night before your operation, do not eat or drink anything after 10 pm at night. In the morning, you can drink just a sip of water to take your BP medicine.""*"
+09:52:31,Email: WEAK prompt,,Write an email to TPA about a pending claim.,0.3,"Here is a template you can use to email a Third-Party Administrator (TPA) regarding a pending claim. Just fill in the bracketed information **[like this]** before sending.
+
+***
+
+**Subject:** Status Update Request: Pending Claim **[Insert Claim Number]** – **[Patient/Insured Name]**
+
+Dear **[TPA Name or Claims Department]**,
+
+I am writing to inquire about the status of a claim submitted on **[Date of Submission]**, which currently shows as pending in your system. 
+
+To help you locate the file, here are the details of the claim:
+
+* **Claim Reference Number:** [Insert Claim Number]
+* **Insured / Patient Name:** [Insert Full Name]
+* **Policy / Group Number:** [Insert Policy/Group Number]
+* **Date of Service / Incident:** [Insert Date]
+* **Provider / Hospital Name:** [Insert Provider Name, if applicable]
+* **Claim Amount:** [Insert Total Amount, if applicable]
+
+Could you please provide an update on the current processing status and an estimated timeframe for resolution? Additionally, please let me know if you require any further documentation, medical records, or information from my end to help finalize this claim.
+
+Thank you for your assistance. I look forward to hearing from you soon.
+
+Sincerely,
+
+**[Your Name]**  
+**[Your Phone Number]**  
+**[Your Email Address]**  
+**[Your Relationship to Policyholder, e.g., Policyholder, Provider, Employee]**
+
+***
+
+### Tips for sending this email:
+1. **Attach Documents:** Re-attach original receipts, itemized bills, or claim forms if you suspect they might have been misplaced.
+2. **Be Specific:** If the claim has been pending for an unusually long time (e.g., over 30 days), you can add a sentence like: *""Since it has been over [X] weeks since submission, I would appreciate a prompt update.""*"
+09:53:43,Email: STRONG prompt,,"You are the insurance desk executive at Sunrise Multispeciality Hospital, Mohali (fictional). Draft a polite, firm email to a TPA about cashless claim CL-2291 (fictional) pending for 6 days for a knee replacement. Include subject line, a list of documents already sent, and a request for a reply within 24 hours. Under 150 words. Do not promise anything to the patient.",0.3,"**Subject:** URGENT: Pending Cashless Approval | Claim Ref: CL-2291 (Knee Replacement)
+
+Dear TPA Team,
+
+We are writing to follow up on the cashless authorization for Claim Ref: CL-2291 (Total Knee Replacement), which has been pending approval for six days. 
+
+All required documentation has already been submitted:
+* Completed Pre-authorization Request Form
+* Orthopedic Consultation Notes & Knee X-Ray Reports
+* Pre-operative Diagnostic Investigation Files
+* Detailed Treatment Cost Estimate
+
+The continued delay is affecting the scheduled medical procedure. We request you to urgently process the file and provide the authorization status within the next 24 hours to avoid further disruption.
+
+Sincerely,  
+
+Insurance Desk Executive  
+Sunrise Multispeciality Hospital, Mohali"
+09:56:51,Reference request,,"List 3 published Indian studies on OPD waiting time in hospitals, with authors, journal, year and DOI.",0.3,"Here are 3 published Indian studies evaluating patient waiting times in hospital Outpatient Departments (OPDs):
+
+### 1. Study 1
+* **Title:** A Study on Out Patient Waiting Time in a Tertiary Care Hospital
+* **Authors:** S. K. Jawahar
+* **Journal:** *International Journal of Research in Foundation of Hospital and Healthcare Management*
+* **Year:** 2014
+* **DOI:** [10.5005/jp-journals-10035-1018](https://doi.org/10.5005/jp-journals-10035-1018)
+
+---
+
+### 2. Study 2
+* **Title:** Reducing patient waiting time in outpatient clinic using Lean methodology
+* **Authors:** Rohit Kumar and L. K. Bharadwaj
+* **Journal:** *International Journal of Health Care Quality Assurance*
+* **Year:** 2014
+* **DOI:** [10.1108/IJHCQA-03-2013-0026](https://doi.org/10.1108/IJHCQA-03-2013-0026)
+
+---
+
+### 3. Study 3
+* **Title:** Service Quality Assessment in Hospital Outpatient Departments: A Comparative Study of Public and Private Sector Hospitals in India
+* **Authors:** B. R. Debata, B. Patnaik, and A. Mishra
+* **Journal:** *Journal of Health Management*
+* **Year:** 2013
+* **DOI:** [10.1177/0972063413486036](https://doi.org/10.1177/0972063413486036)"
+09:58:24,Gemini for 3-LLM comparison,,What is the Ayushman Bharat Digital Mission and what is an ABHA ID?,0.3,"The **Ayushman Bharat Digital Mission (ABDM)** and the **ABHA ID** are two key components of the Indian Government’s initiative to digitize and modernize the country’s healthcare system. 
+
+Here is a simple breakdown of what they are, how they work, and how they benefit citizens.
+
+---
+
+### 1. What is the Ayushman Bharat Digital Mission (ABDM)?
+
+Launched in September 2021 by the Ministry of Health and Family Welfare, **ABDM** is a national initiative aimed at creating a seamless, integrated digital health infrastructure across India. 
+
+Instead of carrying physical files, paper prescriptions, and medical reports from one doctor or hospital to another, ABDM enables all medical records to be stored and shared digitally.
+
+#### **Key Components of ABDM:**
+* **ABHA (Ayushman Bharat Health Account):** Digital identity for citizens.
+* **Healthcare Professionals Registry (HPR):** A comprehensive database of registered doctors and medical practitioners across modern and traditional systems of medicine.
+* **Health Facility Registry (HFR):** A database of all public and private healthcare facilities (hospitals, clinics, diagnostic labs, pharmacies).
+* **Personal Health Records (PHR) App:** Applications (like the ABHA App or Paytm/Arogya Setu integrations) that allow individuals to access and link their health records.
+
+---
+
+### 2. What is an ABHA ID?
+
+An **ABHA ID** (Ayushman Bharat Health Account ID) is a **unique 14-digit number** assigned to an individual citizen. 
+
+Think of it as a **""Health Aadhaar"" or digital health card**. It acts as a central account where all your personal medical records—such as prescriptions, lab test results, doctor consultations, and discharge summaries—can be linked securely.
+
+#### **Key Features of the ABHA ID:**
+* **14-Digit Number & ABHA Address:** Along with the 14-digit number, you also get an ""ABHA Address"" (similar to a UPI ID, e.g., `yourname@abdm`), which makes logging in and sharing data easy.
+* **100% Voluntary:** Creating an ABHA ID is completely optional.
+* **Consent-Based Sharing:** Your health data is private. Doctors, hospitals, or insurance companies **cannot access your records without your explicit digital consent** (you receive an OTP/notification to approve access).
+* **Portability:** Works across all states and across both public and private hospitals that are integrated with ABDM.
+
+---
+
+### Key Benefits for Citizens
+
+1. **Paperless Healthcare:** No need to carry heavy files, old X-rays, or lost prescriptions when visiting a doctor.
+2. **Access Anywhere in India:** If you travel to a different city or consult a new specialist, they can view your medical history instantly (with your permission), leading to better diagnoses and fewer repeated tests.
+3. **Faster Hospital Registration:** You can scan a QR code at participating hospitals to register automatically without waiting in long queues to fill out forms.
+4. **Secure Digital Access:** All records are stored digitally in a centralized, encrypted system.
+
+---
+
+### How to Create an ABHA ID
+
+Anyone with an Indian identity document can create an ABHA ID in less than 2 minutes:
+
+1. **Visit the Official Website:** Go to [abha.abdm.gov.in](https://abha.abdm.gov.in) or download the **ABHA App** (or use platforms like Aarogya Setu, Paytm, etc.).
+2. **Choose Registration Method:** You can register using your **Aadhaar Card** or **Driving License**.
+3. **OTP Verification:** Enter your number and verify via the OTP sent to your registered mobile number.
+4. **Download ABHA Card:** Once verified, your 14-digit ABHA card will be generated, which you can download or print.
+
+---
+
+### ⚠️ Common Confusion: ABDM vs. PM-JAY
+* **PM-JAY (Ayushman Card):** A government-funded health insurance scheme providing up to ₹5 Lakh per year for free medical treatment to low-income families.
+* **ABDM / ABHA ID:** A **digital records management platform** available to **all citizens** regardless of income, aimed at digitizing health files (it is not insurance)."
